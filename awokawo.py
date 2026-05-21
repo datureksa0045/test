@@ -1,1 +1,1 @@
-main {}
+print("Saya akan lawan")
